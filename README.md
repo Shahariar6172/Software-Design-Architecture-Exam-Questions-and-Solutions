@@ -1,5 +1,5 @@
 # Software Design & Architecture: Exam Questions and Solutions
-# Questions collect from IT-24015
+# Questions Collect from IT-24015
 
 ---
 
@@ -144,3 +144,11 @@ Let **P** = set of method pairs that share no instance variables, and **Q** = se
 | Entry point | one controller per page | one controller for all requests |
 | Shared logic | repeated in each controller | centralized |
 | Best for | small, simple sites | large, complex applications |
+
+## Author
+ 
+**Al-Shahariar** 
+
+ID: IT-24057
+
+Department of ICT, Mawlana Bhashani Science and Technology University (MBSTU)
